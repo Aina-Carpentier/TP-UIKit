@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		DB3E6D732E719AB5003F4027 /* DocumentTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB3E6D722E719AB5003F4027 /* DocumentTableViewController.swift */; };
+		DB3E6D7A2E71B86E003F4027 /* ryan-quintal-Vp8RnXSnJ6I-unsplash.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DB3E6D782E71B86E003F4027 /* ryan-quintal-Vp8RnXSnJ6I-unsplash.jpg */; };
+		DB3E6D7B2E71B86E003F4027 /* 66-north-pCReqVXQa3U-unsplash.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DB3E6D792E71B86E003F4027 /* 66-north-pCReqVXQa3U-unsplash.jpg */; };
+		DB3E6D7F2E71BF76003F4027 /* DocumentViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB3E6D7E2E71BF76003F4027 /* DocumentViewController.swift */; };
 		DBCD8A422E716FF7006C2772 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBCD8A412E716FF7006C2772 /* AppDelegate.swift */; };
 		DBCD8A442E716FF7006C2772 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBCD8A432E716FF7006C2772 /* SceneDelegate.swift */; };
 		DBCD8A462E716FF7006C2772 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBCD8A452E716FF7006C2772 /* ViewController.swift */; };
@@ -16,6 +20,10 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		DB3E6D722E719AB5003F4027 /* DocumentTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentTableViewController.swift; sourceTree = "<group>"; };
+		DB3E6D782E71B86E003F4027 /* ryan-quintal-Vp8RnXSnJ6I-unsplash.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "ryan-quintal-Vp8RnXSnJ6I-unsplash.jpg"; sourceTree = "<group>"; };
+		DB3E6D792E71B86E003F4027 /* 66-north-pCReqVXQa3U-unsplash.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "66-north-pCReqVXQa3U-unsplash.jpg"; sourceTree = "<group>"; };
+		DB3E6D7E2E71BF76003F4027 /* DocumentViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentViewController.swift; sourceTree = "<group>"; };
 		DBCD8A3E2E716FF7006C2772 /* Document App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Document App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		DBCD8A412E716FF7006C2772 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		DBCD8A432E716FF7006C2772 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -24,6 +32,7 @@
 		DBCD8A4A2E716FF8006C2772 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		DBCD8A4D2E716FF8006C2772 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		DBCD8A4F2E716FF8006C2772 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DBCD8A552E7172B4006C2772 /* Answers.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Answers.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -40,6 +49,7 @@
 		DBCD8A352E716FF7006C2772 = {
 			isa = PBXGroup;
 			children = (
+				DBCD8A552E7172B4006C2772 /* Answers.md */,
 				DBCD8A402E716FF7006C2772 /* Document App */,
 				DBCD8A3F2E716FF7006C2772 /* Products */,
 			);
@@ -56,10 +66,14 @@
 		DBCD8A402E716FF7006C2772 /* Document App */ = {
 			isa = PBXGroup;
 			children = (
+				DB3E6D7E2E71BF76003F4027 /* DocumentViewController.swift */,
+				DB3E6D792E71B86E003F4027 /* 66-north-pCReqVXQa3U-unsplash.jpg */,
+				DB3E6D782E71B86E003F4027 /* ryan-quintal-Vp8RnXSnJ6I-unsplash.jpg */,
 				DBCD8A412E716FF7006C2772 /* AppDelegate.swift */,
 				DBCD8A432E716FF7006C2772 /* SceneDelegate.swift */,
 				DBCD8A452E716FF7006C2772 /* ViewController.swift */,
 				DBCD8A472E716FF7006C2772 /* Main.storyboard */,
+				DB3E6D722E719AB5003F4027 /* DocumentTableViewController.swift */,
 				DBCD8A4A2E716FF8006C2772 /* Assets.xcassets */,
 				DBCD8A4C2E716FF8006C2772 /* LaunchScreen.storyboard */,
 				DBCD8A4F2E716FF8006C2772 /* Info.plist */,
@@ -126,7 +140,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				DBCD8A4E2E716FF8006C2772 /* LaunchScreen.storyboard in Resources */,
+				DB3E6D7A2E71B86E003F4027 /* ryan-quintal-Vp8RnXSnJ6I-unsplash.jpg in Resources */,
 				DBCD8A4B2E716FF8006C2772 /* Assets.xcassets in Resources */,
+				DB3E6D7B2E71B86E003F4027 /* 66-north-pCReqVXQa3U-unsplash.jpg in Resources */,
 				DBCD8A492E716FF7006C2772 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -138,8 +154,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DB3E6D7F2E71BF76003F4027 /* DocumentViewController.swift in Sources */,
 				DBCD8A462E716FF7006C2772 /* ViewController.swift in Sources */,
 				DBCD8A422E716FF7006C2772 /* AppDelegate.swift in Sources */,
+				DB3E6D732E719AB5003F4027 /* DocumentTableViewController.swift in Sources */,
 				DBCD8A442E716FF7006C2772 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -226,6 +244,7 @@
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = 2;
 			};
 			name = Debug;
 		};
@@ -281,6 +300,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				TARGETED_DEVICE_FAMILY = 2;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -308,7 +328,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -335,7 +355,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
